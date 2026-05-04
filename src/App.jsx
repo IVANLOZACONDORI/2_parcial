@@ -1,8 +1,8 @@
-import InstagramTemplate from "./components/templates/InstagramTemplate";
+import MainTemplate from "./components/templates/MainTemplate";
 import "./styles/main.css";
 
 function App() {
-  return <InstagramTemplate />;
+  return <MainTemplate />;
 }
 
 export default App;
