@@ -1,5 +1,5 @@
-function UserAvatar() {
-  return <div className="avatar">IMG</div>;
+function IconButton({ icon }) {
+  return <button className="icon-button">{icon}</button>;
 }
 
-export default UserAvatar;
+export default IconButton;
